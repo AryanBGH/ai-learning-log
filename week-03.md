@@ -1,32 +1,29 @@
-# Week 03 – Data Cleaning & Data Readiness Validation
+# Week 03 – Data Cleaning & Phase‑A Closure
 
-## Context
-This week completed the data groundwork for Project‑1 by executing all planned data cleaning checks and producing an analysis‑ready dataset. The emphasis was on correctness and traceability over transformation.
+## Goals and Focus
+Validate dataset integrity through systematic checks and formally close the data preparation phase before starting exploratory analysis.
 
-## Initial Understanding
-I expected data cleaning to reveal multiple issues that would need to be fixed. I also initially thought that only visible transformations were “real work.”
+## What Was Built or Set Up
+- Executed missing value, categorical consistency, numerical sanity, duplicate, and schema checks
+- Created and committed an analysis‑ready cleaned dataset
+- Completed a formal data cleaning log to document checks and outcomes
 
-## What I Did
-- Verified the absence of missing or placeholder values
-- Confirmed categorical value consistency across segmentation variables
-- Performed numerical sanity checks on all quantitative fields
-- Checked for duplicates and schema inconsistencies
-- Created and committed a cleaned dataset to serve as the formal handoff to EDA
-- Logged every check transparently, including cases where no action was required
+## What Was Learned
+- Data quality validation is part of analytical rigor, not a mechanical step
+- “No changes required” is still a meaningful and professional outcome
+- Explicit phase closure prevents reasoning drift later
 
-## Key Learnings
-- Data quality validation is part of analysis discipline, not a mechanical step
-- Explicit documentation matters even when no changes are made
-- Forcing a clear Phase‑A closure reduces uncertainty in later reasoning
+## Constraints Faced
+- Python execution unavailable due to environment restrictions
+- Cleaning limited to spreadsheet‑based validation and documentation
 
 ## Decisions Made
 **Decision:** Do not perform unnecessary transformations  
-**Reason:** Dataset integrity was already sufficient for descriptive analysis  
-**Consequence:** Preserved interpretability and avoided introducing artificial bias
+**Reason:** Dataset integrity was sufficient for descriptive analysis  
+**Consequence:** Preserved interpretability and avoided artificial bias
 
-## Friction / Notes
-- Resisted the urge to “clean for the sake of cleaning”
-- Learned to treat phase completion as a first‑class milestone
+## Next Steps
+Transition to Phase‑B and begin exploratory data analysis focused on churn segmentation and decision‑relevant comparisons.
 
 ## Interview Framing
-“I validated dataset integrity through systematic checks, documented the entire cleaning process, and formally transitioned from data preparation to exploratory analysis.”
+“I validated and documented dataset readiness through systematic checks and explicitly closed the data preparation phase before starting exploratory analysis.”
